@@ -1,0 +1,5 @@
+env_ppg/
+__pycache__/
+*.pyc
+CODICE/logs/
+DATA/
