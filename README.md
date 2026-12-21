@@ -1,4 +1,3 @@
-cat << 'EOF' > README.md
 # Stima HR (BPM) da segnale PPG — Baseline CNN + LSTM
 
 Pipeline di pre-elaborazione, addestramento e valutazione di una rete neurale **CNN + LSTM** per la stima della frequenza cardiaca (Heart Rate, in BPM) da segnale PPG, con split per soggetto (valutazione su soggetti mai visti).
@@ -9,6 +8,8 @@ Pipeline di pre-elaborazione, addestramento e valutazione di una rete neurale **
 - `CODICE/train_cnn_lstm.py`: definizione della rete CNN + LSTM, addestramento, validazione, monitoraggio TensorBoard e test finale.
 
 *(I dati grezzi/elaborati, il modello `.keras` e i log di TensorBoard sono esclusi dal repository tramite `.gitignore`.)*
+
+- **Dimensione modello (`cnn_lstm_ppg_bpm`):** 46,017 parametri totali (45,825 trainable, 192 non-trainable; ~179.75 KB in float32)
 
 - **Configurazione training:** max 30 epoche, `batch_size = 64`, `ReduceLROnPlateau` su `val_loss` (best checkpoint all'epoca 19)
 
